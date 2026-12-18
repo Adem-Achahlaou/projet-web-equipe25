@@ -1,4 +1,4 @@
-- Description -
+- - Description -
 
 Projet réalisé dans le cadre de notre module universitaire, axé sur la conception et le développement d'une application web interactive en *HTML / CSS* et JavaScript.
 
